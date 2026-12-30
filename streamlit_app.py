@@ -147,6 +147,12 @@ with st.sidebar:
     if st.button("Clear Text", use_container_width=True):
         st.session_state.draft_input = ""
         st.rerun()
+    st.divider()
+    st.markdown(
+        "**Student:** Emmanuel Isibor Osakpolor  \n"
+        "**Course:** Financial Technology (CSC 331)  \n"
+        "**Matric No:** `24AG034849`"
+    )
 
 st.markdown(
     """
@@ -155,7 +161,9 @@ st.markdown(
         <h1 class="hero-title">Prose Polish Studio</h1>
         <p class="hero-sub">Paste any AI-generated draft to strip dashes, backslashes, markdown symbols, and curly quotes while preserving meaning.</p>
       </div>
-      <span class="teal-pill">100% Local · Meaning Preserved</span>
+      <div style="font-family:'JetBrains Mono',monospace; font-size:0.74rem; font-weight:600; color:#0f766e; background:rgba(13,148,136,0.10); border:1px solid rgba(13,148,136,0.20); padding:7px 13px; border-radius:12px; text-align:right; line-height:1.45;">
+        Emmanuel Isibor Osakpolor<br/>Financial Technology · 24AG034849
+      </div>
     </div>
     """,
     unsafe_allow_html=True,
